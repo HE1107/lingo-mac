@@ -1,0 +1,10 @@
+.private/
+*.zip
+*.dmg
+*.app
+.env*
+.DS_Store
+*.key
+*.pem
+*.p12
+*.mobileprovision
